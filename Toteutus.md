@@ -4,4 +4,4 @@ Työn toteutusta helpotti huomattavasti samaan aikaan käyty kurssi android ohje
 
 Tosiaan sovellus näyttää tältä:
 
-<img src="https://github.com/K1516/RobotCar1/blob/master/image/sivu3.PNG" width="600" height="800"/>
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/Toteutussivu.jpg" width="600" height="800"/>
