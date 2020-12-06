@@ -1,4 +1,6 @@
 # Työn toteutus
+###### Kuvat näkyvissä paremmin [Kuvat kansiossa](https://github.com/K1516/RobotCar1/tree/master/image)
+
 
 Työn toteutuksessa on käytetty android studiota sovelluksen tekemiseen ja Raspberry Pi:tä auton liikkuvuuden tekemiseen. Sovelluksen tekoa helpotti huomattavasti samaan aikaan käyty kurssi android ohjelmoinnista. Sen avulla sain sovelluksen tehtyä aika nopeasti ilman suurta tutkimusta. Ainoa ongelma oli tuo mqtt:n saaminen toimivaksi. 
 
@@ -48,7 +50,7 @@ Myös määrritellään kaikki napit, joita käytössä:
 
 <img src="https://github.com/K1516/RobotCar1/blob/master/image/android2.PNG" width="300" height="150"/>
 
-Myös nappien toiminnallisuuden tekeminen oli hyvin samankaltainen kuin raspberryllä.
+Myös nappien toiminnallisuuden tekeminen oli hyvin samankaltainen kuin raspberryllä. Eli määrriteltiin topic ja jokaiselle napille oma viesti mikä lähetetään. 
 
 <img src="https://github.com/K1516/RobotCar1/blob/master/image/android4.PNG" width="300" height="150"/>
 
