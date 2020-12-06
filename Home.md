@@ -7,7 +7,7 @@ Täältä löytyy syventävämmin tietoa projektin suunnittelusta, toteutuksesta
 ### Sisällysluettelo
 * [1. Suunnittelu](https://github.com/K1516/RobotCar1/wiki/Suunnittelu)
 * [2. Toteutus](https://github.com/K1516/RobotCar1/wiki/Toteutus)
-* [3. Tarvikkeet]()
+* [3. Tarvikkeet](https://github.com/K1516/RobotCar1/wiki/Tarvikkeet)
 * [4. Aikataulu]()
 * [5. Itsearviointi]()
 * [6. Linkkejä]()
