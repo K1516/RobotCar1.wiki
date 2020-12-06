@@ -2,13 +2,17 @@
 
 Työn toteutuksessa on käytetty android studiota sovelluksen tekemiseen ja Raspberry Pi:tä auton liikkuvuuden tekemiseen. Sovelluksen tekoa helpotti huomattavasti samaan aikaan käyty kurssi android ohjelmoinnista. Sen avulla sain sovelluksen tehtyä aika nopeasti ilman suurta tutkimusta. Ainoa ongelma oli tuo mqtt:n saaminen toimivaksi. 
 
-Python oli tosiaan itselle tuolloin vielä tuntematon kieli, joten piti aluksi hieman tutkia ja opetella sitä. Loppujen lopuksihan tuo sovellus on aika yksinkertainen. Uskoisin, että ilman pythonin tuntemustakaan siitä käy helposti ilmi mitä on tehty missäkin kohdassa. Aluksi piti tietenkin lisäillä kirjastoja, kuten raspberryn pinnien käyttöön yksi, mqtt ja näppäimistön käyttö.
+Python oli tosiaan itselle tuolloin vielä tuntematon kieli, joten piti aluksi hieman tutkia ja opetella sitä. Loppujen lopuksihan tuo sovellus on aika yksinkertainen. Uskoisin, että ilman pythonin tuntemustakaan siitä käy helposti ilmi mitä on tehty missäkin kohdassa. Aluksi piti tietenkin lisäillä kirjastoja, kuten raspberryn pinnien käyttöön, mqtt ja näppäimistön käyttö. Ilman raspberryn kirjastoa ohjelma ei osaisi tunnistaa pinnien käyttöä, liikkuvuus on tehty niin, että tietystä kirjaimesta liikkuu, joten näppäimistölle piti myös hakea kirjasto. Alla kuvassa kaikki kirjastot.
 
 <img src="https://github.com/K1516/RobotCar1/blob/master/image/Python1.PNG" width="300" height="150"/>
 
- Ilman raspberryn kirjastoa ohjelma ei osaisi tunnistaa pinnien käyttöä, liikkuvuus on tehty niin, että tietystä kirjaimesta liikkuu, joten näppäimistölläkin pystyy autolla ajamaan halutessaan.
 
-Aluksi piti vain luoda jokaiselle liikkeelle oma funktio ja määrittää mitä raspberryn pinnejä käytetään siinä, jonka jälkeen funktiota kutsutaan tietyn näppäimen painalluksesta. Viimeinen vaihe oli muuttaa puhelimesta tuleva viesti siihen muotoon, että raspberryllä tehty sovellus tajuaa sen näppäimen painamiseksi. Tämän osion takia jäi projekti viimeistelemättä alkuperäiselle kurssille. Silloin jäi huomaamatta tuo viestin muutos tuohon komentoon liittyväksi. 
+
+Aluksi piti vain luoda jokaiselle liikkeelle oma funktio ja määrittää mitä raspberryn pinnejä käytetään siinä, sekä tietenkin määrittää mitä raspberryn pinnejä ylipäätänsä käytetään (Netistä löytyy määrityksen raspberryn jokaiselle pinnille, josta käy ilmi mikä kyseisen pinnin toimintatarkoitus on, jossakin virta ja jokin ohjelmoitava). Alla ensimäinen kuva raspberryn pinnien käyttöön.
+
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/Python2.PNG" width="300" height="150"/>
+
+ jälkeen funktiota kutsutaan tietyn näppäimen painalluksesta. Viimeinen vaihe oli muuttaa puhelimesta tuleva viesti siihen muotoon, että raspberryllä tehty sovellus tajuaa sen näppäimen painamiseksi. Tämän osion takia jäi projekti viimeistelemättä alkuperäiselle kurssille. Silloin jäi huomaamatta tuo viestin muutos tuohon komentoon liittyväksi. 
 
 Tosiaan sovellus näyttää tältä:
 
