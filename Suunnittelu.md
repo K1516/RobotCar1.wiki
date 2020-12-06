@@ -1,10 +1,10 @@
-![](/kuvat/mobiili/sivu1.png)# Työn suunnittelu
+# Työn suunnittelu
 
 Aluksi oli aikeissa tehdä neljällä moottorilla varustettu auto, jossa jokainen pyörä sisältäisi moottorit, eli neliveto. Myös kamera oli alkujaan suunnitelmissa mukana, myös osittain toteutuksessakin aluksi. 
 
 ### Sovelluksen suunnittelu 
 
-![Sovelluksen näkymä, sivu1](/kuvat/mobiili/sivu1.png)
+![Sovelluksen näkymä, sivu1](file:///C:/Users/Omistaja/Pictures/Mobiili/Sivu1.PNG)
 ![Sovelluksen näkymä, sivu2]()
 
 ###### Linkki [Toteutukseen](https://github.com/K1516/RobotCar1/wiki/Toteutus)
