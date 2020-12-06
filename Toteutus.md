@@ -32,10 +32,11 @@ Lopussa määrriteltynä mqtt:n asetuksia. Eli onko raspberry publisher vai subs
 
 <img src="https://github.com/K1516/RobotCar1/blob/master/image/python6.PNG" width="300" height="150"/>
 
-Tosiaan sovellus näyttää tältä:
+Ja sitten androidin puolelle. Tosiaan sovellus näyttää tältä:
 
 <img src="https://github.com/K1516/RobotCar1/blob/master/image/Toteutussivu.jpg" width="400" height="600"/>
 
 Eli aika pelkistetyn näköinen. Tuossakin oikeastaan turhaa on nuo start ja stop, koska ohjelma yhdistää käynnistäessä suoraan raspberryyn itsensä, eikä tuo start nappi toimi muuten oikein, eli se yhdistää vain kerran, mutta jos painat stoppia niin ei yhdistä enää uudestaan, vaan pitää käynnistää sovellus kokonaan uudestaan (mahdollisesti korjaus tulossa). Stop puolestaan toimii, eli sitä painaessa sulkee yhteyden eikä sovelluksella pysty ohjaamaan auto sen jälkeen. 
 
 Sovellus toimii painalluksesta, eli pidät pohjassa niin auto menee siihen suuntaan kuin halutaan, siinä on pieni aikaviive eli ei pysähdy välittömästi, kun ottaa sormen pois napista. 
+
