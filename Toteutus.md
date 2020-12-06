@@ -16,7 +16,11 @@ Jokaisen liikeen funktiot alla olevassa kuvassa. Piti siis vain määritellä mi
 
 <img src="https://github.com/K1516/RobotCar1/blob/master/image/python5.PNG" width="300" height="450"/>
 
- jälkeen funktiota kutsutaan tietyn näppäimen painalluksesta. Viimeinen vaihe oli muuttaa puhelimesta tuleva viesti siihen muotoon, että raspberryllä tehty sovellus tajuaa sen näppäimen painamiseksi. Tämän osion takia jäi projekti viimeistelemättä alkuperäiselle kurssille. Silloin jäi huomaamatta tuo viestin muutos tuohon komentoon liittyväksi. 
+ Nyt kun pinnit ja liikkuvuus on määritelty, pitää kertoa milloin kutsutaan mitäkin funktiota. Tähän tosiaan aluksi käytetään näppäimistöä, eli tietyn kirjaimen painalluksesta liikkuu siihen suuntaan. Määritin itse perus kirjaimet w, a, s ja d:n. Silloin kun painat esim w:tä, se tulostuu raspberryn terminaaliin ja siitä tunnistaa mitä liikettä pitäisi tehdä. Tämä on myös mobiilisovelluksessa tehtynä niin, että viestinä tulee raspberryyn w, a, s tai d, jonka se muuttaa näppäimistön käskyksi.
+
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/Python4.PNG" width="300" height="150"/>
+
+Viimeinen vaihe oli muuttaa puhelimesta tuleva viesti siihen muotoon, että raspberryllä tehty sovellus tajuaa sen näppäimen painamiseksi. Tämän osion takia jäi projekti viimeistelemättä alkuperäiselle kurssille. Silloin jäi huomaamatta tuo viestin muutos tuohon komentoon liittyväksi. 
 
 Tosiaan sovellus näyttää tältä:
 
