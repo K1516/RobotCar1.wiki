@@ -40,3 +40,20 @@ Eli aika pelkistetyn näköinen. Tuossakin oikeastaan turhaa on nuo start ja sto
 
 Sovellus toimii painalluksesta, eli pidät pohjassa niin auto menee siihen suuntaan kuin halutaan, siinä on pieni aikaviive eli ei pysähdy välittömästi, kun ottaa sormen pois napista. 
 
+Androidille piti ottaa aika monta kirjastoa käyttöön, jotta mqtt toimisi. Ainakin silloin, kun tämä projekti on tehty alunperin (voi olla nykyään jo vaihtunut). Alla kirjastot
+
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/android1.PNG" width="300" height="150"/>
+
+Myös määrritellään kaikki napit, joita käytössä:
+
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/android2.PNG" width="300" height="150"/>
+
+
+Mqtt:n käyttöönotto oli myös osittain ongelmallinen itselle, lähinnä piti tajuta miten käytetään ja mitä kaikkea piti kirjastoista lisätä sekä mitä tarvittiin gradleen ja manifestiin lisätä. Oli loppuviimein aika moneen paikkaan lisättynä määrityksiä yms. jotta saatiin yhteys toimimaan. Raspberryllä huomattavasti helpompi operaatio. Alla kuvat mainactivitystä, gradlesta ja manifestistä. Kaikki siis kirjastoja lukuunottamatta mitä piti lisätä. Koodin rakentaminen oli silloin helppoa muuten, koska pahon sivuilla oli suoraan kerrottuna mitä tarvitaan, jotta saadaan homma toimimaan androidilla (nykyään voi olla täysin eri tyyli ja ohjeet, mutta silloin oli vain tämä tapaus näkyvillä heillä itsellään).
+
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/android3.PNG" width="300" height="150"/>
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/gradle1.PNG" width="300" height="150"/>
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/manifesti.PNG" width="300" height="150"/>
+
+
+###### Linkki [Tarvikkeisiin](https://github.com/K1516/RobotCar1/wiki/Tarvikkeet)
