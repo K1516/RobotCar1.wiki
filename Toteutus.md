@@ -54,6 +54,10 @@ Myös nappien toiminnallisuuden tekeminen oli hyvin samankaltainen kuin raspberr
 
 <img src="https://github.com/K1516/RobotCar1/blob/master/image/android4.PNG" width="300" height="150"/>
 
+Nappien tekeminen oli helppoa, määritin suurimmaksi osaksi suoraan koodilla kaikki, sijaintia jouduin hienosäätämään ihan layoutista suoraan, jottai sain halutun lopputuloksen. Alla kuva nappien määrritelmistä, jokainenhan on identtinen toiminnallisuuksiltaan, teksti ja sijainti vain vaihtuvat
+
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/android6.PNG" width="300" height="150"/>
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/mock.PNG" width="300" height="450"/>
 
 Mqtt:n käyttöönotto oli myös osittain ongelmallinen itselle, lähinnä piti tajuta miten käytetään ja mitä kaikkea piti kirjastoista lisätä sekä mitä tarvittiin gradleen ja manifestiin lisätä. Oli loppuviimein aika moneen paikkaan lisättynä määrityksiä yms. jotta saatiin yhteys toimimaan. Raspberryllä huomattavasti helpompi operaatio. Alla kuvat mainactivitystä, gradlesta ja manifestistä. Kaikki siis kirjastoja lukuunottamatta mitä piti lisätä. Koodin rakentaminen oli silloin helppoa muuten, koska pahon sivuilla oli suoraan kerrottuna mitä tarvitaan, jotta saadaan homma toimimaan androidilla (nykyään voi olla täysin eri tyyli ja ohjeet, mutta silloin oli vain tämä tapaus näkyvillä heillä itsellään).
 
