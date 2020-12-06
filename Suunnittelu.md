@@ -11,6 +11,6 @@ Sovellusta lähdin suunnittelemaan aluksi niin, että haen samassa verkossa olev
 
 Seuraavana oli vuorossa itse ohjaussivu, johon tosiaan alunperin koitin saada myös kameran mukaan. Liikkuminen napin painalluksesta sekä käynnistys- ja lopetusnapit. Ideana oli, että yhdistämisen jälkeen käynnistysnapista auto ns. käynnistyisi ja ennen ei ottaisi liikkumiseen tarkoitettuja komentaja vastaan ja lopetusnapista tietenkin sammuttaisi auton. Tavoitteena oli ettei sovellusta tarvitse sulkea aina, kun haluaa yhdistää uudestaan autoon, vaan pystyy jatkamaan heti käyttöä, kun painaa käynnistämistä. Alapuolella ohjaussivusta kuva, joka oli myös aluksi toteutuksessa
 
-<img src="https://github.com/K1516/RobotCar1/blob/master/image/Sivu2.PNG" width="600" height="800"/>
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/sivu2.PNG" width="600" height="800"/>
 
 ###### Linkki [Toteutukseen](https://github.com/K1516/RobotCar1/wiki/Toteutus)
