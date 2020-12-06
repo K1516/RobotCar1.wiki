@@ -1,4 +1,4 @@
-# Työn suunnittelu
+![](/kuvat/mobiili/sivu1.png)# Työn suunnittelu
 
 Aluksi oli aikeissa tehdä neljällä moottorilla varustettu auto, jossa jokainen pyörä sisältäisi moottorit, eli neliveto. Myös kamera oli alkujaan suunnitelmissa mukana, myös osittain toteutuksessakin aluksi. 
 
