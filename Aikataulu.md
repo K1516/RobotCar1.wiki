@@ -18,3 +18,8 @@ Auton kokoaminen | 20h
 Raportin tekeminen | 8h
 Videodemon tekeminen ja auton uudelleen kokoaminen | 5h
 Yhteensä | 128h
+
+
+Ajat suuntaa antavia, koska tarkkaan en muista kaikkea, mutta tuohon tutkimustyöhön ja mqtt:n toimimiseen ja auton kokoamiseen meni suurin osa ajasta. Testaus kuuluu myös osittain siihen, koska testasin samaa aikaa, kun kokosin autoa.
+
+###### Linkki [Itsearviointiin](https://github.com/K1516/RobotCar1/wiki/Itsearviointi)
