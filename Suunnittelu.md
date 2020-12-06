@@ -4,7 +4,7 @@ Aluksi oli aikeissa tehdä neljällä moottorilla varustettu auto, jossa jokaine
 
 ### Sovelluksen suunnittelu 
 
-<img src="https://github.com/K1516/RobotCar1/blob/master/image/Sivu1.PNG" width="400" height="600"/>
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/Sivu1.PNG" width="600" height="800"/>
 
 
 ###### Linkki [Toteutukseen](https://github.com/K1516/RobotCar1/wiki/Toteutus)
