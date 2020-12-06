@@ -1,7 +1,7 @@
 # Työssä käytetyt tarvikkeet
 
 * Raspberry Pi 3
-* Motor Stepper
+* [Motor Stepper](http://www.kouluelektroniikka.fi/cgi-bin/shop.cgi?action=prodshow&usr=veg2ha0m7cm0ler5s3jm4u9dn6&prodid=4901%20438)
 * 2 x  moottoreita + niihin renkaat
 * Kääntyvä etupyörä
 * Akkuna toimi varavirtalähe
