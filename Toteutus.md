@@ -67,5 +67,7 @@ Mqtt:n käyttöönotto oli myös osittain ongelmallinen itselle, lähinnä piti 
 
 <img src="https://github.com/K1516/RobotCar1/blob/master/image/manifesti.PNG" width="300" height="150"/>
 
+Näissä pääsin hyvin pitkälle ennen varsinaisen auton kokoomista. Siinä oli oma hommansa saada motor stepperi toimimaan oikein, koska tuntui siltä, että mitä enemmän tutkin asiaa netin syövereistä, sitä vanhemmalta komponentilta tuo oma tuntui. Johtojen paikkoja oli ehkä ylivoimaisesti suurin homma koko projektissa. Aina piti aloittaa alusta, jos ja kun jokin meni testauksessa pieleen piti miettiä johdotus uusiksi. Joissakin kohtaan sai virran jatkuvasti ja joissakin pelkästään toinen moottori sai virran eikä toinen, vaikka oli kytkettynä samalla tavalla. Välillä taisi olla myös niin, että toinen pyörä pyöri jatkuvasti ja toinen käskystä. Loppujen lopuksi sain onneksi jotenkin tuon kytkemisen toimimaan, mikä on myös uudestaan kokoamisessa ongelma. Muistaakseni olin ottanut kuvan kytkennöistä, mutta tähän hätään en löytänyt sitä mistään (luultavasti poistanut sen viime kurssin jälkeen). Kuva valmiista autosta löytyy etusivulta. 
+
 
 ###### Linkki [Tarvikkeisiin](https://github.com/K1516/RobotCar1/wiki/Tarvikkeet)
