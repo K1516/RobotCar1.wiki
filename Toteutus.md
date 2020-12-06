@@ -26,7 +26,7 @@ Nyt kun pinnit ja liikkuvuus on määritelty, pitää kertoa milloin kutsutaan m
 <img src="https://github.com/K1516/RobotCar1/blob/master/image/python4.PNG" width="300" height="150"/>
 
 
-Yhteyden muodostaminen ja siihen tarvittava topicin määrittäminen tapahtuu seuraavasti alla olevassa kuvassa. Eli kun laitteet on yhdistetty raspberry tulostaa terminaaliin tekstin "Connected with result code ", tätähän ei tietenkään nähdä silloin, kun autoa käytetään, mutta auttoi testaamisessa, jotta tiesi onko laitteet yhdistetty vai ei. Myös määrritellään topic eli tuo "movement/move" on topic, jota mqtt etsii, jos viesti tulee jollakin muulla topicilla mqtt ohittaa sen suoraan, koska etsii tiettyä topicia ja sen sisältöä. 
+Yhteyden muodostaminen ja siihen tarvittava topicin määrittäminen tapahtuu seuraavasti alla olevassa kuvassa. Eli kun laitteet on yhdistetty raspberry tulostaa terminaaliin tekstin "Connected with result code ", tätähän ei tietenkään nähdä silloin, kun autoa käytetään, mutta auttoi testaamisessa, jotta tiesi onko laitteet yhdistetty vai ei. Myös määrritellään topic eli tuo "movement/move" on topic, jota mqtt etsii, jos viesti tulee jollakin muulla topicilla mqtt ohittaa sen suoraan, koska etsii tiettyä topicia ja sen sisältöä. Yhteyden muodostaminen on tehty tosiaan mqtt:n asennuksen mukana tulleilla esimerkkejä muokkaamalla. [Linkki](https://pypi.org/project/paho-mqtt/#subscribe-unsubscribe) löytyy myös linkit osiosta.
 
 <img src="https://github.com/K1516/RobotCar1/blob/master/image/python3.PNG" width="300" height="150"/>
 
