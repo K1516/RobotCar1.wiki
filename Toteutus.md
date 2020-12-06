@@ -26,7 +26,7 @@ Nyt kun pinnit ja liikkuvuus on määritelty, pitää kertoa milloin kutsutaan m
 
 Yhteyden muodostaminen ja siihen tarvittava topicin määrittäminen tapahtuu seuraavasti alla olevassa kuvassa. 
 
-<img src="https://github.com/K1516/RobotCar1/blob/master/image/python3.PNG" width="400" height="400"/>
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/python3.PNG" width="400" height="200"/>
 
 Viimeinen vaihe oli muuttaa puhelimesta tuleva viesti siihen muotoon, että raspberryllä tehty sovellus tajuaa sen näppäimen painamiseksi. Tämän osion takia jäi projekti viimeistelemättä alkuperäiselle kurssille. Silloin jäi huomaamatta tuo viestin muutos tuohon komentoon liittyväksi. 
 
