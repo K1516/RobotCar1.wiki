@@ -14,7 +14,7 @@ Aluksi piti vain luoda jokaiselle liikkeelle oma funktio ja määrittää mitä 
 
 Jokaisen liikeen funktiot alla olevassa kuvassa. Piti siis vain määritellä mistä pinnistä tulee virtaa ja mistä ei ja nämä tietenkin piti kytkeä oikein.
 
-<img src="https://github.com/K1516/RobotCar1/blob/master/image/python3.PNG" width="300" height="150"/>
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/python5.PNG" width="300" height="450"/>
 
  jälkeen funktiota kutsutaan tietyn näppäimen painalluksesta. Viimeinen vaihe oli muuttaa puhelimesta tuleva viesti siihen muotoon, että raspberryllä tehty sovellus tajuaa sen näppäimen painamiseksi. Tämän osion takia jäi projekti viimeistelemättä alkuperäiselle kurssille. Silloin jäi huomaamatta tuo viestin muutos tuohon komentoon liittyväksi. 
 
