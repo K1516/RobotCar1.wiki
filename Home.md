@@ -5,9 +5,9 @@ Täältä löytyy syventävämmin tietoa projektin suunnittelusta, toteutuksesta
 
 
 ### Sisällysluettelo
-*[1. Suunnittelu]()
-*[2. Toteutus]()
-*[3. Tarvikkeet]()
-*[4. Aikataulu]()
-*[5. Itsearviointi]()
-*[6. Linkkejä]()
+* [1. Suunnittelu]()
+* [2. Toteutus]()
+* [3. Tarvikkeet]()
+* [4. Aikataulu]()
+* [5. Itsearviointi]()
+* [6. Linkkejä]()
