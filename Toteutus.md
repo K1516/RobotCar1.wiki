@@ -8,9 +8,13 @@ Python oli tosiaan itselle tuolloin vielä tuntematon kieli, joten piti aluksi h
 
 
 
-Aluksi piti vain luoda jokaiselle liikkeelle oma funktio ja määrittää mitä raspberryn pinnejä käytetään siinä, sekä tietenkin määrittää mitä raspberryn pinnejä ylipäätänsä käytetään (Netistä löytyy määrityksen raspberryn jokaiselle pinnille, josta käy ilmi mikä kyseisen pinnin toimintatarkoitus on, jossakin virta ja jokin ohjelmoitava). Alla ensimäinen kuva raspberryn pinnien käyttöön.
+Aluksi piti vain luoda jokaiselle liikkeelle oma funktio ja määrittää mitä raspberryn pinnejä käytetään siinä, sekä tietenkin määrittää mitä raspberryn pinnejä ylipäätänsä käytetään (Netistä löytyy määrityksen raspberryn jokaiselle pinnille, josta käy ilmi mikä kyseisen pinnin toimintatarkoitus on, jossakin virta ja jokin ohjelmoitava). Alla ensimäinen kuva raspberryn pinnien käyttöön. Itse käytin siis neljää pinniä juuri sen takia, jotta voi myöhemmin lisätä kaksi moottoria autoon. 
 
 <img src="https://github.com/K1516/RobotCar1/blob/master/image/Python2.PNG" width="300" height="150"/>
+
+Jokaisen liikeen funktiot alla olevassa kuvassa. Piti siis vain määritellä mistä pinnistä tulee virtaa ja mistä ei ja nämä tietenkin piti kytkeä oikein.
+
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/python3.PNG" width="300" height="150"/>
 
  jälkeen funktiota kutsutaan tietyn näppäimen painalluksesta. Viimeinen vaihe oli muuttaa puhelimesta tuleva viesti siihen muotoon, että raspberryllä tehty sovellus tajuaa sen näppäimen painamiseksi. Tämän osion takia jäi projekti viimeistelemättä alkuperäiselle kurssille. Silloin jäi huomaamatta tuo viestin muutos tuohon komentoon liittyväksi. 
 
