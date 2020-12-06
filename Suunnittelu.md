@@ -17,4 +17,6 @@ Molemmat ylläolevista kuvista olivat myös alunperin toteutuksena, kun aluksi a
 
 Suunnitelmissa oli aluksi tehdä neliveto, jota aloin työstämään heti, kun olin tarpeeksi tutkinut ja opetellut pythonia, jotta saan kaikki toimimaan. Sovellus ja auton liikkuvuus oli tehtynä paljon ennen, kun ostin tuon robottiauton pohjan itselleni, sen takia myös jätin koodiin tuon neliveto mahdollisuuden, koska ajattelin myöhemmin mahdollisesti päivittää auton neljään moottoriin. 
 
+Myös ideana oli vielä laittaa hifistelyä mukaan, jos aikaa riittää ja saan auton toimimaan muuten hyvissä ajoin. Eli ajatuksena oli lisätä etuvalot, jotka saisi päälle ja pois halutessaan. Myös kaiuttimen lisäämistä ajattelin, jotta voisin soittaa musiikkia sieltä. Nämä jäivät kuitenkin ajatuksen tasolle enkä ikinä sen enempää miettinyt, vaan ajattelin, että olisi tosiaan hifistelyä, jos aikaa jää. Valothan ei luultavasti olisi ollut edes iso homma lisätä, niille erikseen nappi sovellukseen ja samaa yhteyttä käyttänyt kuin liikkuminen, sekä tietenkin omat pinnit raspberrystä, jotka ohjaavat virran tuloa valoihin.
+
 ###### Linkki [Toteutukseen](https://github.com/K1516/RobotCar1/wiki/Toteutus)
