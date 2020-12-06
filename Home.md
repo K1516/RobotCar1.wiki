@@ -1,7 +1,6 @@
 # Mobiiliohjattava robottiauto
 ###### Tekijä Risto Laine
 
-Täältä löytyy syventävämmin tietoa projektin suunnittelusta, toteutuksesta yms.
 
 
 ### Sisällysluettelo
