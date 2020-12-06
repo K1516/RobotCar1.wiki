@@ -16,4 +16,5 @@ Androidin MQTT | 8h
 Testaus ja yhteyden korjaaminen | 12h
 Auton kokoaminen | 20h
 Raportin tekeminen | 8h
-Yhteensä | 123h
+Videodemon tekeminen | 3h
+Yhteensä | 126h
