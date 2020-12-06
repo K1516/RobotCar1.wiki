@@ -24,11 +24,13 @@ Nyt kun pinnit ja liikkuvuus on määritelty, pitää kertoa milloin kutsutaan m
 <img src="https://github.com/K1516/RobotCar1/blob/master/image/python4.PNG" width="300" height="150"/>
 
 
-Yhteyden muodostaminen ja siihen tarvittava topicin määrittäminen tapahtuu seuraavasti alla olevassa kuvassa. 
+Yhteyden muodostaminen ja siihen tarvittava topicin määrittäminen tapahtuu seuraavasti alla olevassa kuvassa. Eli kun laitteet on yhdistetty raspberry tulostaa terminaaliin tekstin "Connected with result code ", tätähän ei tietenkään nähdä silloin, kun autoa käytetään, mutta auttoi testaamisessa, jotta tiesi onko laitteet yhdistetty vai ei. Myös määrritellään topic eli tuo "movement/move" on topic, jota mqtt etsii, jos viesti tulee jollakin muulla topicilla mqtt ohittaa sen suoraan, koska etsii tiettyä topicia ja sen sisältöä. 
 
 <img src="https://github.com/K1516/RobotCar1/blob/master/image/python3.PNG" width="300" height="150"/>
 
-Viimeinen vaihe oli muuttaa puhelimesta tuleva viesti siihen muotoon, että raspberryllä tehty sovellus tajuaa sen näppäimen painamiseksi. Tämän osion takia jäi projekti viimeistelemättä alkuperäiselle kurssille. Silloin jäi huomaamatta tuo viestin muutos tuohon komentoon liittyväksi. 
+Lopussa määrriteltynä mqtt:n asetuksia. Eli onko raspberry publisher vai subscriber, mitä tehdään yhdistäessä, määrritellään viestin sekä kerrotaan ip-osoite mitä käytetään. Molemmissa pitää olla sama ip-osoite, jotta lähetetään viesti oikeaan laitteeseen ja saadaan ne yhdistettyä. Ja lopuksi laitettuna looppi, jotta sovellus ei suljeudu itsestään tietyn ajan tai toiminnon jälkeen.
+
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/python6.PNG" width="300" height="150"/>
 
 Tosiaan sovellus näyttää tältä:
 
