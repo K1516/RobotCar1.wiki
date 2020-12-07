@@ -20,7 +20,7 @@ Videodemon tekeminen ja auton uudelleen kokoaminen | 5h
 Yhteensä | 133h
 
 
-Ajat aika suuntaa antavia, osaan voinut mennä enemmän aikaa ja osaa vähän vähemmän. Auton kokoamisesta ja testauksesta osa tunneista tullut nyt ja kaikki sen jälkeen tehtynät nyt. Loput on projektin aloituksesta tai syksyllä 2019 tehty, joten tarkkaa aikataulua en muista. 
+Ajat aika suuntaa antavia, osaan voinut mennä enemmän aikaa ja osaa vähän vähemmän. suurin osa tunneista on tehty projektin alkaessa syksyllä 2017 tai syksyllä 2019, jolloin tein muutaman korjauksen projektiin, joten tarkkaa aikataulua en muista. 
 Tarkkaan en muista kaikkea, mutta tuohon tutkimustyöhön ja mqtt:n toimimiseen ja auton kokoamiseen meni suurin osa ajasta. Testaus kuuluu myös osittain siihen, koska testasin samaa aikaa, kun kokosin autoa.
 
 ###### Linkki [Itsearviointiin](https://github.com/K1516/RobotCar1/wiki/Itsearviointi)
