@@ -16,8 +16,9 @@ Androidin MQTT | 8h
 Testaus ja yhteyden korjaaminen | 12h
 Auton kokoaminen | 20h
 Raportin tekeminen | 8h
-Videodemon tekeminen ja auton uudelleen kokoaminen | 5h
-Yhteensä | 133h
+Seminaarin valmistelu |2h
+Auton muokkaaminen nelivedoksi| 5h
+Yhteensä | 135h
 
 
 Ajat aika suuntaa antavia, osaan voinut mennä enemmän aikaa ja osaa vähän vähemmän. suurin osa tunneista on tehty projektin alkaessa syksyllä 2017 tai syksyllä 2019, jolloin tein muutaman korjauksen projektiin, joten tarkkaa aikataulua en muista. 
