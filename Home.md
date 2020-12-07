@@ -1,7 +1,7 @@
 # Mobiiliohjattava robottiauto
 ###### Tekijä Risto Laine
 
-<img src="https://github.com/K1516/RobotCar1/blob/master/image/auto2.jpg" width="600" height="800"/>
+<img src="https://github.com/K1516/RobotCar1/blob/master/image/auto2.jpg" width="900" height="800"/>
 
 ### Sisällysluettelo
 * [1. Työn aloitus](https://github.com/K1516/RobotCar1/wiki/Ty%C3%B6n-aloitus)
