@@ -1,7 +1,7 @@
 # Työssä käytetyt tarvikkeet
 
 * [Raspberry Pi 3](https://www.gigantti.fi/product/tietokoneet/tietokonekomponentit/emolevyt/RASPI3MODB1GB/raspberry-pi-3-model-b-yhden-piirilevyn-tietokone)
-* [Motor Stepper](http://www.kouluelektroniikka.fi/cgi-bin/shop.cgi?action=prodshow&usr=veg2ha0m7cm0ler5s3jm4u9dn6&prodid=4901%20438)
+* [Motor Stepper](http://www.kouluelektroniikka.fi/cgi-bin/shop.cgi?action=prodshow&usr=qo339mk769fuahlsbl2hppl285&prodid=VMA409)
 * 2 x  moottoreita + niihin renkaat
 * Kääntyvä etupyörä
 * Akkuna toimi varavirtalähe
