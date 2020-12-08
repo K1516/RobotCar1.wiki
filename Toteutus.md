@@ -5,7 +5,17 @@
 Työn toteutuksessa on käytetty android studiota sovelluksen tekemiseen ja Raspberry Pi:tä auton liikkuvuuden tekemiseen. Sovelluksen tekoa helpotti huomattavasti samaan aikaan käyty kurssi android ohjelmoinnista. Sen avulla sain sovelluksen tehtyä aika nopeasti ilman suurta tutkimusta. Ainoa ongelma oli tuo mqtt:n saaminen toimivaksi. 
 
 
-Python oli tosiaan itselle tuolloin vielä tuntematon kieli, joten piti aluksi hieman tutkia ja opetella sitä. Loppujen lopuksihan tuo sovellus on aika yksinkertainen. Uskoisin, että ilman pythonin tuntemustakaan siitä käy helposti ilmi mitä on tehty missäkin kohdassa. Aluksi piti tietenkin lisäillä kirjastoja, kuten raspberryn pinnien käyttöön, mqtt ja näppäimistön käyttö. Ilman raspberryn kirjastoa ohjelma ei osaisi tunnistaa pinnien käyttöä, liikkuvuus on tehty niin, että tietystä kirjaimesta liikkuu, joten näppäimistölle piti myös hakea kirjasto. Alla kuvassa kaikki kirjastot.
+Python oli tosiaan itselle tuolloin vielä tuntematon kieli, joten piti aluksi hieman tutkia ja opetella sitä. Loppujen lopuksihan tuo sovellus on aika yksinkertainen. Uskoisin, että ilman pythonin tuntemustakaan siitä käy helposti ilmi mitä on tehty missäkin kohdassa.
+
+Alkuun tarvittavia asennuksia raspberryyn, joita piti tehdä, ainakin nyt uuden raspberryn kanssa:
+* sudo pip install paho-mqtt
+* sudo pip install mosquitto
+* sudo pip install mosquitto-clients
+
+Ilman noita mqtt:n käyttö ei onnistu, itselläni oli python 2.7 suoraan asennettuna, joten jos sitä ei löydy niin joutuu myös erikseen asentamaan.
+
+
+ Aluksi piti tietenkin lisäillä kirjastoja, kuten raspberryn pinnien käyttöön, mqtt ja näppäimistön käyttö. Ilman raspberryn kirjastoa ohjelma ei osaisi tunnistaa pinnien käyttöä, liikkuvuus on tehty niin, että tietystä kirjaimesta liikkuu, joten näppäimistölle piti myös hakea kirjasto. Alla kuvassa kaikki kirjastot.
 
 <img src="https://github.com/K1516/RobotCar1/blob/master/image/Python1.PNG" width="300" height="150"/>
 
