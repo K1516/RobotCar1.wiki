@@ -8,9 +8,9 @@ Työn toteutuksessa on käytetty android studiota sovelluksen tekemiseen ja Rasp
 Python oli tosiaan itselle tuolloin vielä tuntematon kieli, joten piti aluksi hieman tutkia ja opetella sitä. Loppujen lopuksihan tuo sovellus on aika yksinkertainen. Uskoisin, että ilman pythonin tuntemustakaan siitä käy helposti ilmi mitä on tehty missäkin kohdassa.
 
 Alkuun tarvittavia asennuksia raspberryyn, joita piti tehdä, ainakin nyt uuden raspberryn kanssa:
-* sudo pip install paho-mqtt
-* sudo pip install mosquitto
-* sudo pip install mosquitto-clients
+* sudo pip install paho-mqtt [Linkki ohjeisiin](https://pypi.org/project/paho-mqtt/)
+* sudo apt-get install mosquitto [Linkki ohjeisiin](https://www.instructables.com/Installing-MQTT-BrokerMosquitto-on-Raspberry-Pi/)
+* sudo pip install mosquitto-clients [Linkki ohjeisiin](https://www.instructables.com/Installing-MQTT-BrokerMosquitto-on-Raspberry-Pi/)
 
 Ilman noita mqtt:n käyttö ei onnistu, itselläni oli python 2.7 suoraan asennettuna, joten jos sitä ei löydy niin joutuu myös erikseen asentamaan.
 
